@@ -1,0 +1,5 @@
+{
+  "name": "Ping Pong Nexus",
+  "description": "Um aplicativo web mobile para registrar partidas de pingue-pongue, visualizar o ranking de jogadores e agendar jogos. Ele possui integração com a API Gemini para gerar resumos divertidos das partidas.",
+  "requestFramePermissions": []
+}
